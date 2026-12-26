@@ -3,15 +3,17 @@
 Gerado a partir de `name` e `description` dos arquivos `SKILL.md`. 
 A classificação por área ajuda na navegação e não indica maturidade nem testes concluídos.
 
-Total: **100 skills**.
+Total: **102 skills**.
 
 Atualize com `python scripts/generate-index.py`.
 
-## Aprendizagem (7)
+## Aprendizagem (9)
 
 | Skill | Descrição |
 | --- | --- |
+| [criar-anotacoes-de-estudo](skills/aprendizagem/criar-anotacoes-de-estudo/SKILL.md) | Transforme livros, capítulos, artigos, apostilas, textos colados, PDFs, slides, transcrições, podcasts, aulas e vídeos em anotações de estudo fiéis à fonte. |
 | [curriculum-designer](skills/aprendizagem/curriculum-designer/SKILL.md) | Planeje currículos ou trilhas completas para aprender uma área, no ChatGPT Work ou no Codex quando houver código, com competências, dependências e critérios observáveis de domínio. |
+| [gerar-audiobooks](skills/aprendizagem/gerar-audiobooks/SKILL.md) | Transformar em áudio narrado livros, capítulos, artigos científicos, textos colados, PDFs digitais ou escaneados, EPUB, DOCX, páginas acessíveis, imagens de textos e materiais de estudo. |
 | [gerar-trilhas-de-estudo](skills/aprendizagem/gerar-trilhas-de-estudo/SKILL.md) | Crie trilhas de estudo do básico ao avançado com prompts completos e numerados para executar em chats separados e instruções gerais de tutoria para o campo de instruções de um projeto. |
 | [knowledge-gap-finder](skills/aprendizagem/knowledge-gap-finder/SKILL.md) | Diagnostique conceitos ausentes, trechos superficiais, saltos lógicos, alegações sem suporte, repetições e conexões insuficientes em notas ou documentos em relação a um objetivo explícito, no ChatGPT Work ou no Codex quando houver código. |
 | [math-explainer](skills/aprendizagem/math-explainer/SKILL.md) | Ensine por que uma fórmula funciona, derive resultados e conecte representações matemáticas em pedidos de estudo ou de compreensão de código no ChatGPT Work e no Codex. |

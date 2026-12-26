@@ -1,5 +1,10 @@
 # Histórico
 
+## 2026-12-26 — Importação de skills
+
+- Adição de `gerar-audiobooks` e `criar-anotacoes-de-estudo` em aprendizagem, com seus arquivos de apoio.
+- Atualização do catálogo para 102 skills pessoais.
+
 ## 2026-11-08 — Fundação
 
 - Organização inicial da biblioteca, oficina, incubadora, manual, modelos e avaliações.

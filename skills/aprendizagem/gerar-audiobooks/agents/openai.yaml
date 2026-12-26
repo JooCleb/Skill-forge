@@ -1,0 +1,14 @@
+interface:
+  display_name: Gerar audiobooks
+  short_description: Transforme livros, artigos e textos em áudio narrado
+  default_prompt: Use $gerar-audiobooks para transformar este PDF em um audiobook
+    seguindo minhas preferências.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

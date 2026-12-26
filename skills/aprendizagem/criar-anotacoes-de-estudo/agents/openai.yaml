@@ -1,0 +1,14 @@
+interface:
+  display_name: Criar anotações de estudo
+  short_description: Anote textos e vídeos com fontes e questões
+  default_prompt: Use $criar-anotacoes-de-estudo para organizar este material em anotações,
+    exemplos, passagens localizáveis e questões.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

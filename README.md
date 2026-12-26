@@ -64,7 +64,7 @@ python scripts/generate-index.py --check
 python -m unittest discover -s tests
 ```
 
-O validador confere YAML, campos essenciais, nome, pasta, conteúdo e duplicação; o lint apresenta apenas indícios para revisão humana. Os testes automatizados cobrem as ferramentas do repositório, não o comportamento das 100 skills importadas. O fluxo de GitHub Actions executa as verificações estruturais e os testes em pushes e pull requests, quando habilitado.
+O validador confere YAML, campos essenciais, nome, pasta, conteúdo e duplicação; o lint apresenta apenas indícios para revisão humana. Os testes automatizados cobrem as ferramentas do repositório, não o comportamento das skills importadas. O fluxo de GitHub Actions executa as verificações estruturais e os testes em pushes e pull requests, quando habilitado.
 
 ## Licença
 
